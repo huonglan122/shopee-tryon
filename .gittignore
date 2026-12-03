@@ -1,0 +1,7 @@
+.venv/
+.env
+data/raw/
+data/persons/
+*.db
+__pycache__/
+kaggle.json
